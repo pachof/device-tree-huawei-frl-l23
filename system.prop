@@ -1,0 +1,19 @@
+# Display
+ro.opengles.version=196610
+
+# Wi-Fi
+ro.wifi.channels=
+
+# Miscellaneous
+config.disable_consumerir=true
+dalvik.vm.checkjni=false
+net.bt.name=Android
+persist.sys.dalvik.vm.lib.2=libart.so
+ro.comp.sys_support_vndk=
+ro.config.hw_navigationbar=true
+ro.huawei.build.date=Mon Aug 10 12:11:24 CST 2020
+ro.huawei.build.date.utc=1597032684
+ro.huawei.build.host=cn-east-2a-f5533391d1597030371728-3953882817-3c92r
+ro.huawei.build.version.security_patch=2020-07-01
+ro.huawei.touch_boost=1
+
